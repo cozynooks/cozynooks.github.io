@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Koji Kobayashi</title>
+    <meta name="description" content="フルスタックエンジニア Koji Kobayashi (cozynooks) のポートフォリオ。自己紹介、作品、経歴、連絡先。" />
+    <link rel="canonical" href="https://cozynooks.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Koji Kobayashi" />
+    <meta property="og:description" content="フルスタックエンジニア Koji Kobayashi (cozynooks) のポートフォリオ。" />
+    <meta property="og:url" content="https://cozynooks.github.io/" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700&amp;display=swap" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#about">本文へ移動</a>
+
+    <div class="hero">
+      <header class="band">
+        <a href="./">cozynooks</a>
+        <nav aria-label="ページ内">
+          <a href="#about">自己紹介</a>
+          <a href="#works">作品</a>
+          <a href="#career">経歴</a>
+          <a href="#contact">連絡先</a>
+        </nav>
+      </header>
+
+      <div class="band intro">
+        <h1>Koji Kobayashi</h1>
+        <p>フルスタックエンジニア。要件定義からインフラ構築まで、一人で通せます。</p>
+      </div>
+
+      <svg class="scene" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label="荷台に小包を載せた自転車が、街の前に停まっているイラスト">
+        <defs>
+          <g id="wheel" fill="none">
+            <g stroke="#1f2a5a" stroke-width="2">
+              <path id="spokes" d="M-122 0H122M0-122V122M-86-86 86 86M-86 86 86-86" />
+              <use href="#spokes" transform="rotate(22.5)" />
+            </g>
+            <circle r="128" stroke="#1f2a5a" stroke-width="13" />
+            <circle r="117" stroke="#fff" stroke-width="5" />
+            <circle r="11" fill="#1f2a5a" />
+          </g>
+        </defs>
+
+        <circle cx="905" cy="215" r="190" fill="#ffe689" />
+        <!-- 遠景と近景の街。広い画面でも端まで届くよう左右に伸ばす -->
+        <path fill="#fbbd1c" d="M-1200 480V300H-960V240H-800V330H-600V210H-470V290H-300V250H-150V320H0V230H110V170H230V290H340V210H450V320H600V250H700V190H790V300H930V230H1040V310H1200V220H1330V290H1500V200H1640V320H1850V250H2050V300H2400V480Z" />
+        <path fill="#f29f13" d="M-1200 480V380H-900V340H-700V400H-420V350H-250V390H-60V340H60L105 300 150 340V400H330V360H470V410H640V370H830V400H960V350L1010 310 1060 350V390H1260V340H1420V400H1700V350H1900V390H2400V480Z" />
+        <g fill="#ffe689">
+          <path d="M28 255h18v24H28zM62 255h18v24H62zM138 200h18v24h-18zM174 200h18v24h-18zM138 242h18v24h-18zM722 220h18v24h-18zM752 220h18v24h-18zM962 260h18v24h-18zM996 260h18v24h-18zM-436 240h18v24h-18zM-404 240h18v24h-18zM1540 232h18v24h-18zM1580 232h18v24h-18z" />
+        </g>
+        <path fill="#1f2a5a" d="M-1200 474H2400V520H-1200Z" />
+        <path stroke="#ffd02e" stroke-width="5" stroke-dasharray="70 50" d="M-1200 499H2400" />
+
+        <!-- 自転車 -->
+        <use href="#wheel" x="380" y="340" />
+        <use href="#wheel" x="800" y="340" />
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <g stroke="#1f2a5a" stroke-width="8">
+            <path d="M284 196H470M380 340 306 196M380 340 440 196" />
+            <path stroke-width="5" d="M380 326 562 314M380 354 562 382" />
+          </g>
+          <path stroke="#dc3d27" stroke-width="16" d="M380 340 505 172 560 348ZM505 172 738 166M560 348 749 206" />
+          <path stroke="#ff7a63" stroke-width="4" d="M512 167 732 161" />
+          <path stroke="#dc3d27" stroke-width="20" d="M733 148 752 212" />
+          <path stroke="#1f2a5a" stroke-width="12" d="M752 214Q764 292 800 340M505 172 491 128M732 146 728 130 778 122" />
+          <path stroke="#1f2a5a" stroke-width="13" d="M778 122Q828 120 826 156T778 188" />
+          <circle cx="560" cy="348" r="35" stroke="#1f2a5a" stroke-width="9" />
+          <path stroke="#1f2a5a" stroke-width="11" d="M560 348 612 392M594 394H632M560 348 508 304M490 302H526" />
+        </g>
+        <path fill="#1f2a5a" d="M440 116Q442 100 468 104L540 112Q558 116 546 124L500 130Q458 138 440 116Z" />
+
+        <!-- 小包 -->
+        <path fill="#fff" d="M284 82H434V191H284Z" />
+        <path fill="#e3e6f3" d="M400 82H434V191H284V172H400Z" />
+        <path fill="#1f2a5a" d="M284 104H434V112H284Z" />
+        <path fill="#dc3d27" d="M345 166C318 148 319 126 334 126 341 126 345 133 345 135 345 133 349 126 356 126 371 126 372 148 345 166Z" />
+      </svg>
+    </div>
+
+    <main>
+      <section class="band about" id="about">
+        <h2>自己紹介</h2>
+        <div>
+          <h3>いまの仕事</h3>
+          <p>
+            株式会社 JMDC で、オンラインカウンセリングサービス「cotree」のテックリードをしています。生成 AI (Claude Code) を開発フローの中心に据え、少人数のチームで開発しています。
+          </p>
+        </div>
+        <div>
+          <h3>これまで</h3>
+          <p>
+            未経験でファンクラブサイトの構築を任され、自分で学びながら書いたコードが動いた喜びから、20 年近く続けてきました。PHP と Ruby on Rails を軸に、フロントエンドとインフラまで担当しています。
+          </p>
+        </div>
+        <div>
+          <h3>やりたいこと</h3>
+          <p>
+            「やさしさでつながる社会を作る」という cotree のミッションを、個人のミッションにしています。世の中を少しでもよくする、面白くする開発に、チームで取り組んでいきたいです。
+          </p>
+        </div>
+        <div>
+          <h3>得意なこと</h3>
+          <ul class="points">
+            <li>技術選定から実装、インフラ構築、保守運用までの一貫した開発</li>
+            <li>AWS ECS への移行や CI/CD 整備などの基盤刷新</li>
+            <li>最大 10 名のチームのリード、顧客折衝、進行管理</li>
+            <li>設計とコードのレビュー、育成 (THE COACH ACADEMY 基礎修了)</li>
+          </ul>
+        </div>
+        <dl class="stack">
+          <div>
+            <dt>フロントエンド</dt>
+            <dd>React (5 年), Next.js, TypeScript, Vue.js, React Native, Tailwind CSS, Playwright</dd>
+          </div>
+          <div>
+            <dt>バックエンド</dt>
+            <dd>PHP (15 年), Ruby on Rails (7 年), Node.js, Python, Go, OpenAPI</dd>
+          </div>
+          <div>
+            <dt>データベース</dt>
+            <dd>MySQL (12 年), PostgreSQL (4 年), Elasticsearch, MongoDB, BigQuery</dd>
+          </div>
+          <div>
+            <dt>インフラ</dt>
+            <dd>AWS (10 年), GCP (4 年), Terraform, Docker, Kubernetes, GitHub Actions, Vercel</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="band works" id="works">
+        <h2>作品</h2>
+        <h3 class="group">仕事で作ったもの</h3>
+        <ul>
+          <li>
+            <div>
+              <h3>オンラインカウンセリングサービス「cotree」</h3>
+              <p class="meta">2022 年〜 / テックリード / Next.js, Rails, GCP, Terraform</p>
+            </div>
+            <p>CakePHP からのリプレイスを計画し、技術選定から担当しました。予約や決済などの中核ロジック、フロントエンド、デザインシステム、インフラまで開発しています。</p>
+          </li>
+          <li>
+            <div>
+              <h3>ボランティア募集サイトの基盤刷新</h3>
+              <p class="meta">2024〜2026 年 / 業務委託 / AWS ECS, Terraform, GitHub Actions</p>
+            </div>
+            <p>自動テスト環境を整えて実行時間を短縮しました。その後、既存インフラから AWS ECS への移行と、CI/CD の整備を担当しました。</p>
+          </li>
+          <li>
+            <div>
+              <h3>入稿データ自動チェックシステム</h3>
+              <p class="meta">2018〜2019 年 / プロジェクトリーダー / Go, JavaScript, AWS, GCP</p>
+            </div>
+            <p>印刷業界向けに、入稿データのチェックと PDF 生成を行うシステムを新規に立ち上げました。要件定義、基本設計、進行管理を担当しました。</p>
+          </li>
+          <li>
+            <div>
+              <h3>名刺受発注システム</h3>
+              <p class="meta">2018 年 / プロジェクトリーダー、開発 / Rails, React, MySQL, MongoDB</p>
+            </div>
+            <p>名刺の受発注と自動組版のシステムを新規に開発しました。顧客折衝から設計、開発まで担当しました。</p>
+          </li>
+          <li>
+            <div>
+              <h3>アパレル向けカスタムオーダーシステム</h3>
+              <p class="meta">2016〜2017 年 / プロジェクトリーダー / Rails, React Native, AWS</p>
+            </div>
+            <p>オンラインでサイズを調整して発注できるシステムです。10 名のプロジェクトで、企画、要件定義、設計、開発を担当しました。</p>
+          </li>
+          <li>
+            <div>
+              <h3>カスタムマーキングシステム</h3>
+              <p class="meta">2015〜2016 年、2019 年 / プロジェクト管理、バックエンド、インフラ / Laravel, Vue.js, AWS</p>
+            </div>
+            <p>アパレル製品に文字やマークをプリントできるオンラインサービスです。文字やロゴを 3D メッシュで歪ませ、商品写真に沿って立体的に見せるプレビューを備えています。</p>
+          </li>
+        </ul>
+        <h3 class="group">公開リポジトリ</h3>
+        <ul>
+          <li>
+            <div>
+              <h3><a href="https://github.com/cozynooks/gwenda">gwenda</a></h3>
+              <p class="meta">Go / 2026 年</p>
+            </div>
+            <p>Go の標準ライブラリ net/http で作る Web API の土台です。graceful shutdown、ハンドラのテスト、golangci-lint による整形と静的解析を備えています。</p>
+          </li>
+          <li>
+            <div>
+              <h3><a href="https://github.com/cozynooks/CLAUDE.md">CLAUDE.md</a></h3>
+              <p class="meta">Claude Code / 2026 年</p>
+            </div>
+            <p>Claude Code に渡す共通の指示と、使っているスキルをまとめた設定リポジトリです。外部で公開されているスキルも含みます。</p>
+          </li>
+          <li>
+            <div>
+              <h3><a href="https://github.com/cozynooks/cozynooks.github.io">cozynooks.github.io</a></h3>
+              <p class="meta">HTML, CSS / 2026 年</p>
+            </div>
+            <p>このサイトです。ビルドなしの HTML と CSS だけで作り、GitHub Pages で配信しています。</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="band" id="career">
+        <h2>経歴</h2>
+        <!-- PLACEHOLDER: 「2005 年以前」は正確な年が分かったら差し替える -->
+        <ol class="route">
+          <li>
+            <span class="when">2005 年以前</span>
+            <h3>埼玉大学 教養学部 中退</h3>
+          </li>
+          <li>
+            <span class="when">2005 年以前</span>
+            <h3>自転車便 T-serv</h3>
+            <p>メッセンジャー</p>
+          </li>
+          <li>
+            <span class="when">2005 年 9 月〜</span>
+            <h3>ハッチ</h3>
+            <p>眼鏡とコンタクトレンズの販売、加工</p>
+          </li>
+          <li>
+            <span class="when">2007 年 9 月〜</span>
+            <h3>コンテンツ制作会社</h3>
+            <p>未経験からプログラマに。ファンクラブサイトと EC システムの構築、運用</p>
+          </li>
+          <li>
+            <span class="when">2011 年 3 月〜</span>
+            <h3>コンテンツ制作会社</h3>
+            <p>会員制サイトの開発と運用、WordPress でのサイト構築</p>
+          </li>
+          <li>
+            <span class="when">2015 年 1 月〜</span>
+            <h3>印刷・アパレル向けソフトウェア開発会社</h3>
+            <p>受託開発のプロジェクトリーダーとして、顧客折衝、要件定義から開発まで</p>
+          </li>
+          <li>
+            <span class="when">2019 年 6 月〜</span>
+            <h3>株式会社リブセンス</h3>
+            <p>業務委託。転職サービスと社内管理システムの開発、Elasticsearch を使った検索の改善</p>
+          </li>
+          <li>
+            <span class="when">2022 年 1 月〜</span>
+            <h3>株式会社 cotree</h3>
+            <p>オンラインカウンセリングサービス「cotree」の開発</p>
+          </li>
+          <li>
+            <span class="when">2024 年 11 月〜</span>
+            <h3>株式会社 JMDC</h3>
+            <p>吸収合併にともない転籍。引き続き「cotree」のテックリード</p>
+            <p>並行して業務委託で、ボランティア募集サイトの基盤刷新 (2024 年 6 月〜2026 年 3 月) と、エンジニア養成スクールの講師 (2026 年 4 月〜8 月)</p>
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <section class="band contact" id="contact">
+      <h2>連絡先</h2>
+      <p>GitHub のプロフィールからどうぞ。</p>
+      <ul>
+        <li><a class="button" href="https://github.com/cozynooks">GitHub: cozynooks</a></li>
+        <!-- PLACEHOLDER: SNS や問い合わせフォームの URL が決まったら差し替える。メールアドレスは載せない -->
+        <li>SNS・問い合わせフォーム<span class="todo-mark">準備中</span></li>
+      </ul>
+      <footer>© Koji Kobayashi</footer>
+    </section>
+  </body>
+</html>
