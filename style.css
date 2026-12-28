@@ -129,36 +129,31 @@ a:hover {
   padding-top: clamp(32px, 4vw, 56px);
 }
 
-.about .lead {
-  margin-top: -28px;
-  font-size: 18px;
-}
-
 .about h3 {
   margin-bottom: 8px;
 }
 
-.points {
-  padding-left: 1.2em;
-  list-style: disc;
+.about p + p {
+  margin-top: 1em;
 }
 
-.stack {
+.about dl {
   display: grid;
-  gap: 24px;
+  gap: 16px;
   margin: 0;
-  padding-top: 32px;
-  border-top: 2px solid var(--line);
 }
 
-.stack dt {
+.about dd {
+  margin: 0;
+}
+
+.strengths dt {
+  font-weight: 700;
+}
+
+.skills dt {
   color: var(--sub);
   font-size: 14px;
-}
-
-.stack dd {
-  margin: 0;
-  font-weight: 600;
 }
 
 .works {
