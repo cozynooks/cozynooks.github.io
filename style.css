@@ -93,9 +93,6 @@ a:hover {
 
 /* ヒーロー: ライト・ダークとも黄色の面のまま */
 .hero {
-  display: flex;
-  flex-direction: column;
-  min-height: min(100svh, 860px);
   background: var(--sun);
   color: var(--navy);
 }
@@ -132,7 +129,7 @@ a:hover {
 }
 
 .intro {
-  padding-block: clamp(20px, 4vw, 48px) 24px;
+  padding-block: clamp(32px, 6vw, 72px) clamp(48px, 8vw, 96px);
 }
 
 .intro h1 {
@@ -143,14 +140,6 @@ a:hover {
 .intro p {
   margin-top: 16px;
   font-size: 18px;
-}
-
-.scene {
-  display: block;
-  width: 100%;
-  height: clamp(270px, 40vw, 480px);
-  margin-top: auto;
-  overflow: visible;
 }
 
 .about {
@@ -224,7 +213,7 @@ a:hover {
   vertical-align: middle;
 }
 
-/* 経歴: 配達ルートに見立てた線 */
+/* 経歴 */
 .route {
   margin-top: 40px;
 }
@@ -319,10 +308,6 @@ a:hover {
 }
 
 @media (max-width: 640px) {
-  .hero {
-    min-height: 540px;
-  }
-
   .about,
   .stack,
   .works li {
